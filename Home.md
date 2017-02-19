@@ -5,5 +5,6 @@ Installing CLI program
 Installing GUI program
 
 # Better CL experience
-## [Oh My ZSH](http://ohmyz.sh/)
+1. [Oh My ZSH](http://ohmyz.sh/)
 Lot of fun
+2. [autojump](https://github.com/wting/autojump)
