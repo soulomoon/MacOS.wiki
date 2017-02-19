@@ -1,4 +1,4 @@
-# Installation
+# Installation 
 1. [Brew](https://brew.sh/)
 Installing CLI program
 2. [Brew cask](https://caskroom.github.io/)
